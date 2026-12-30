@@ -25,7 +25,7 @@ header_title: "When does a spring chain stay below its free ratio?"
 
 **Keywords.** Eigenvalue ratio; vibrating spring chain; path graph; discrete concavity; Ashbaugh-Benguria bound.
 
-*Version 1.0, 2026-12-30. This text is licensed under CC BY 4.0.*
+*Version 1.0.1, 2026-12-30. DOI: [10.5281/zenodo.25798719](https://doi.org/10.5281/zenodo.25798719). This text is licensed under CC BY 4.0.*
 
 # From a smooth string to a chain of springs {#sec.chain}
 

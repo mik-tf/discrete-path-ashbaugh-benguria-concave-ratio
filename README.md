@@ -2,7 +2,9 @@
 
 Michaël Perreault, ORCID [0009-0003-0017-7658](https://orcid.org/0009-0003-0017-7658), Independent researcher.
 
-Version 1.0, 2026-12-30. (DOI to be added)
+Version 1.0.1, 2026-12-30. (DOI: [10.5281/zenodo.25798719](https://doi.org/10.5281/zenodo.25798719))
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25798719.svg)](https://doi.org/10.5281/zenodo.25798719)
 
 Consider the Dirichlet path Laplacian $L \in \mathbb{R}^{N\times N}$ on $P_N$ ($N \ge 3$) and a real potential $V \in \mathbb{R}^N$ extended by $V_0 = V_{N+1} = 0$ satisfying discrete concavity $(LV)_i = 2V_i - V_{i-1} - V_{i+1} \ge 0$ for all $1 \le i \le N$. We prove that the lowest two eigenvalues of $L + \mathrm{diag}(V)$ satisfy $\lambda_2(L + \mathrm{diag}(V)) / \lambda_1(L + \mathrm{diag}(V)) \le 2 + 2\cos(\pi/(N+1)) = 4\cos^2(\pi/(2(N+1)))$, with equality if and only if $V = 0$.
 
@@ -39,7 +41,7 @@ The Lean 4 project builds without `sorry` and without custom axioms, proving the
 
 ## Cite as
 
-Michaël Perreault, *Sharp Discrete Ashbaugh-Benguria Eigenvalue Ratio Bound on the Path for Zero-Extended Discrete-Concave Potentials*, research paper, version 1.0, 2026. See `CITATION.cff`.
+Michaël Perreault, *Sharp Discrete Ashbaugh-Benguria Eigenvalue Ratio Bound on the Path for Zero-Extended Discrete-Concave Potentials*, research paper, version 1.0.1, 2026. See `CITATION.cff`.
 
 ## Licenses
 

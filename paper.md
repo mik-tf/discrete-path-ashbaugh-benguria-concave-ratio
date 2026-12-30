@@ -29,7 +29,7 @@ Michaël Perreault, ORCID 0009-0003-0017-7658, Independent researcher.
 
 **MSC 2020.** 34L15 (primary); 39A12, 47B36, 15A42 (secondary).
 
-*Version 1.0, 2026-12-30. Research paper. The text is licensed under CC BY 4.0; the accompanying code is MIT-licensed.*
+*Version 1.0.1, 2026-12-30. DOI: [10.5281/zenodo.25798719](https://doi.org/10.5281/zenodo.25798719). Research paper. The text is licensed under CC BY 4.0; the accompanying code is MIT-licensed.*
 
 ```{=latex}
 \newtheorem{proposition}[theorem]{Proposition}
@@ -392,7 +392,7 @@ The mechanism blends discrete potential theory with a finite-path envelope: the 
 
 This archive contains the Lean 4 project in `lean/` (`DiscreteABRatio.Core`, `lean/Challenge.lean`, `AxiomsCheck.lean`, and theorems `noInteriorContact`, `shiftRatioDrop`, `momentEnvelope`, and `shortPathStrict`, verified with `leanchecker` and `lean-challenge-check`), the 45-digit Python and exact rational verification script (`code/verify_discrete_ab.py`) and figure script (`code/make_figures.py`), the zero-libm C99 interval certifier (`code/cert_discrete_ab.c` and `code/verify_c99.sh`, compiled with `-std=c99`, `-Wall`, `-Wextra`, `-Werror`, `-ffp-contract=off`, `-mno-fma`, and `-fno-builtin`, verified byte-identical across `-O0`, `-O2`, and `UBSan+ASan` on GCC 13.3 and GCC 15.2 with `FMA=0`, exact `%a` enclosures, and three rejected sabotage mutants), archived outputs in `results/`, figures in `figures/`, and a companion introduction in `intro/`. Run `make check` for the Python verifier, `make c99` for the C99 certifier, `make figures` to redraw the figures, and `make lean` to build and verify the Lean project.
 
-The code and data are archived at https://github.com/mik-tf/discrete-path-ashbaugh-benguria-concave-ratio; the archived DOI is added in version 1.0.1.
+The code and data are archived at https://github.com/mik-tf/discrete-path-ashbaugh-benguria-concave-ratio (DOI: 10.5281/zenodo.25798719).
 
 # Acknowledgements {#sec.ack .unnumbered}
 
