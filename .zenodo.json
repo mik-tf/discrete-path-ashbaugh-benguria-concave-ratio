@@ -1,0 +1,32 @@
+{
+  "title": "Sharp Discrete Ashbaugh-Benguria Eigenvalue Ratio Bound on the Path for Zero-Extended Discrete-Concave Potentials",
+  "version": "1.0",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/mik-tf/discrete-path-ashbaugh-benguria-concave-ratio",
+      "relation": "isSupplementedBy",
+      "scheme": "url"
+    }
+  ],
+  "description": "<p>For every integer N &gt;= 3, let L be the Dirichlet path Laplacian on P_N and extend V in R^N by V_0 = V_{N+1} = 0. Whenever V is zero-extended discrete-concave ((LV)_i = 2V_i - V_{i-1} - V_{i+1} &gt;= 0 for all 1 &lt;= i &lt;= N), we prove that the lowest two eigenvalues of L + diag(V) satisfy lambda_2 / lambda_1 &lt;= 2 + 2 cos(pi/(N+1)) = 4 cos^2(pi/(2(N+1))), with equality if and only if V = 0. By contrast, dropping the zero-extension boundary conditions or relaxing to interior-only concave or discrete single-barrier nonnegative potentials fails for every N &gt;= 3. The proof combines compactified cone existence via the positive Green inverse, Wronskian monotonicity with Hellmann-Feynman reduction to affine boundary rays, and a discrete first-moment envelope with a truncated subpath estimate. Core structural inequalities are formalized in Lean 4 on Mathlib v4.36.0 and checked alongside a zero-libm C99 interval certifier and 45-digit numerical verification.</p>",
+  "creators": [
+    {
+      "name": "Perreault, Michaël",
+      "orcid": "0009-0003-0017-7658",
+      "affiliation": "Independent researcher"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": [
+    "Ashbaugh-Benguria inequality",
+    "eigenvalue ratio",
+    "discrete Laplacian",
+    "path graph",
+    "discrete concavity",
+    "Sturm oscillation",
+    "Jacobi matrices"
+  ],
+  "language": "eng"
+}

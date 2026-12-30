@@ -1,0 +1,35 @@
+=== Verification of Discrete Path Ashbaugh-Benguria Bound (45-digit + exact rational) ===
+
+[1] Exact Rational Green Matrix L*G = I and Free Spectrum
+  N= 3: R(N) = 3.414213562373095
+  N= 4: R(N) = 3.618033988749895
+  N= 5: R(N) = 3.732050807568877
+  N=10: R(N) = 3.918985947228995
+  N=25: R(N) = 3.985417748196108
+  N=60: R(N) = 3.997348179769661
+  [OK] Exact rational L*G = I and endpoint inequalities R(3) > 3, R(4) > 18/5, (18/5)^3 > 9*pi^2/2.
+  [OK] N=2 supplementary check: max ratio over 300 cone draws = 2.99880560 < R(2) = 3; non-necessity V=(0,s,0) confirmed.
+
+[2] Step 1: Endpoint Minimum Bound and Escaping Limsup <= 2
+  [OK] Large-t escape rays (t=1e5): both bounds of (5) hold; max ratio = 1.99994000 < 2.0001 < R(N).
+
+[3] Step 2: Wronskian Monotonicity & 45-Digit Hellmann-Feynman
+  [OK] 45-digit Hellmann-Feynman max error = 3.449e-23 (< 1e-18); free N=3 zero-node Wronskian < 0.
+
+[4] Step 3: Affine Rays, Moment Envelope (9*K*M^2 >= 8), and shortPathStrict
+  [OK] 42 affine cases: max(rho-R)=-8.240e-04 < 0, min(K*M^2)=1.692310 >= 8/9.
+
+[5] Cone Exhaustive Ray & Random Mixture Checks
+  N= 3: max(extreme rays + 200 mixtures) = 3.41421150 < R=3.41421356
+  N= 4: max(extreme rays + 200 mixtures) = 3.61803056 < R=3.61803399
+  N= 5: max(extreme rays + 200 mixtures) = 3.73204571 < R=3.73205081
+  N=10: max(extreme rays + 200 mixtures) = 3.91896793 < R=3.91898595
+  N=25: max(extreme rays + 200 mixtures) = 3.98531539 < R=3.98541775
+  N=60: max(extreme rays + 200 mixtures) = 3.99678314 < R=3.99734818
+
+[6] Counterexamples Without Zero-Extended Concavity
+  N= 3: R=3.4142, ramp=26.2626, strict_int=26.0983, barrier=50.7563
+  N= 4: R=3.6180, ramp=17.9356, strict_int=17.8171, barrier=50.5469
+  N=10: R=3.9190, ramp=6.8630, strict_int=6.8061, barrier=50.3005
+
+ALL PASS

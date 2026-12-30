@@ -1,0 +1,28 @@
+[1] Machin Pi & Threshold Constants (exact binary64 %a enclosures)
+  pi       in [0x1.921fb54442d07p+1, 0x1.921fb54442d2ep+1] (~3.141592653589794)
+  4*pi^2   in [0x1.3bd3cc9be45c1p+5, 0x1.3bd3cc9be4602p+5] (< 40.0)
+  9*pi^2/2 in [0x1.634e462f60e78p+5, 0x1.634e462f60ec3p+5] (< 45.0)
+
+[2] Sharp Discrete Path Ratios R(N) = 2 + 2*cos(pi/(N+1))
+  N= 3: R(N) in [0x1.b504f333f9dd5p+1, 0x1.b504f333f9df6p+1] (~3.4142135623731)
+  N= 4: R(N) in [0x1.cf1bbcdcbfa47p+1, 0x1.cf1bbcdcbfa61p+1] (~3.6180339887499)
+  N= 5: R(N) in [0x1.ddb3d742c264ap+1, 0x1.ddb3d742c2661p+1] (~3.7320508075689)
+  N=10: R(N) in [0x1.f5a154de6a824p+1, 0x1.f5a154de6a834p+1] (~3.9189859472290)
+  N=25: R(N) in [0x1.fe222b34b33aep+1, 0x1.fe222b34b33bcp+1] (~3.9854177481961)
+  N=60: R(N) in [0x1.ffa91aeb6afbdp+1, 0x1.ffa91aeb6afcbp+1] (~3.9973481797697)
+  (18/5)^3 in [0x1.753f7ced91683p+5, 0x1.753f7ced9168cp+5] > 9*pi^2/2
+
+[3] Synthetic Binary64 Sample Checks of shortPathStrict (N >= 4)
+  Verified 33 synthetic (N, K, M, t) subpath instances strictly < R(N)*(K + t*M).
+
+[4] N=3 Non-Zero-Extended Witness V = (10, 10, 0) (via analytic interlacing)
+  11/2 in [0x1.5ffffffffffffp+2, 0x1.6000000000001p+2] > R(3) <= 0x1.b504f333f9df6p+1
+
+ALL C99 INTERVAL CHECKS PASSED.
+
+Parity & Hygiene Receipt:
+Compiler: gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0
+Flags: -std=c99 -Wall -Wextra -Werror -ffp-contract=off -mno-fma -fno-builtin
+FMA=0 (objdump FMA instruction count: 0)
+-O0 == -O2 == UBSan+ASan byte-identical SHA-256: 5486bfdbeba859abbb3398686072f998117f1db7208a3f687c770caa9de80170
+Sabotage controls: domain/ordering + unsabotaged control PASS (rc=0); mutants 1, 2, 3 FAIL (rc!=0)

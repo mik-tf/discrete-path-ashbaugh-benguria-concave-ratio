@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Sharp Discrete Ashbaugh-Benguria Eigenvalue Ratio Bound on the Path for Zero-Extended Discrete-Concave Potentials"
+type: article
+authors:
+  - family-names: Perreault
+    given-names: Michaël
+    orcid: "https://orcid.org/0009-0003-0017-7658"
+    affiliation: Independent researcher
+date-released: 2026-12-30
+version: "1.0"
+repository-code: "https://github.com/mik-tf/discrete-path-ashbaugh-benguria-concave-ratio"
+license: CC-BY-4.0
+keywords:
+  - Ashbaugh-Benguria inequality
+  - eigenvalue ratio
+  - discrete Laplacian
+  - path graph
+  - discrete concavity
+  - Sturm oscillation
+  - Jacobi matrices

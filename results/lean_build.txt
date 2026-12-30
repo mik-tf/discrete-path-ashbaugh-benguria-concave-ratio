@@ -1,0 +1,11 @@
+⚠ [18250/18254] Built DiscreteABRatio.Core (17s)
+warning: DiscreteABRatio/Core.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18251/18254] Ran DiscreteABRatio.Core:irArts
+warning: DiscreteABRatio/Core.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✔ [18252/18254] Built DiscreteABRatio (5.6s)
+Build completed successfully (18254 jobs).
+'DiscreteABRatio.noInteriorContact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiscreteABRatio.shiftRatioDrop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiscreteABRatio.momentEnvelope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DiscreteABRatio.shortPathStrict' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEANCHECKER PASS

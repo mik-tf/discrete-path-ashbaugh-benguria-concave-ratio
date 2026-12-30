@@ -1,0 +1,2 @@
+ok   lean-challenge-check: 4 theorem(s), 45 lines, sha256=e286556063c30df94b1ac2e51da06ce3e82ebbcada8adaadabee8703a6680fcb
+e286556063c30df94b1ac2e51da06ce3e82ebbcada8adaadabee8703a6680fcb  lean/Challenge.lean
